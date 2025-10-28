@@ -1,11 +1,13 @@
-[gd_scene load_steps=5 format=3 uid="uid://dj1tpxjdn5ofd"]
+[gd_scene load_steps=6 format=3 uid="uid://dj1tpxjdn5ofd"]
 
 [ext_resource type="Script" uid="uid://dg3yl6ol20ldu" path="res://mods/Player/player.gd" id="1_3qsve"]
+[ext_resource type="Texture2D" uid="uid://byv6rdn7lr0pe" path="res://mods/Player/baby.png" id="2_3yoxi"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_bqisn"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_bqisn"]
-albedo_color = Color(0, 0, 1, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_2qfd8"]
+albedo_texture = ExtResource("2_3yoxi")
+uv1_offset = Vector3(0.465, 0, 0)
 
 [sub_resource type="SphereMesh" id="SphereMesh_3qsve"]
 
@@ -17,5 +19,5 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.499048, 0)
 shape = SubResource("SphereShape3D_bqisn")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D"]
-material_override = SubResource("StandardMaterial3D_bqisn")
+material_override = SubResource("StandardMaterial3D_2qfd8")
 mesh = SubResource("SphereMesh_3qsve")

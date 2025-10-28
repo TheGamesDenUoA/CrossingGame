@@ -5,4 +5,5 @@
 [node name="Menus" instance=ExtResource("1_id5k6")]
 
 [node name="Title" parent="ColorRect" index="0"]
-text = "Winner!"
+text = "Winner!
+(Yummy Windex!)"
