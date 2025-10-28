@@ -1,8 +1,24 @@
-[gd_scene load_steps=2 format=3 uid="uid://dcfqkcg3xf5rt"]
+[gd_scene load_steps=3 format=3 uid="uid://dcfqkcg3xf5rt"]
 
 [ext_resource type="PackedScene" uid="uid://clcavc0feho5b" path="res://mods/Menus/Menus.tscn" id="1_fc2v7"]
+[ext_resource type="Texture2D" uid="uid://b3o3sj24mnjq2" path="res://mods/Menus/dust_baby.png" id="2_mg52e"]
 
 [node name="Menus" instance=ExtResource("1_fc2v7")]
 
 [node name="Title" parent="ColorRect" index="0"]
+offset_left = -360.0
+offset_top = 42.0
+offset_right = 362.0
+offset_bottom = 179.0
 text = "Game Over"
+
+[node name="StartGame" parent="ColorRect" index="1"]
+offset_left = -72.0
+offset_top = -145.0
+offset_right = 66.06494
+offset_bottom = -88.40503
+
+[node name="DustBaby" type="Sprite2D" parent="." index="1"]
+position = Vector2(575, 327.00006)
+scale = Vector2(1.1121271, 0.87299466)
+texture = ExtResource("2_mg52e")

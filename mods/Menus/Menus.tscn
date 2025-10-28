@@ -18,6 +18,7 @@ anchor_right = 1.0
 anchor_bottom = 1.0
 grow_horizontal = 2
 grow_vertical = 2
+color = Color(1, 0.8509804, 0, 1)
 
 [node name="Title" type="Label" parent="ColorRect"]
 layout_mode = 1
@@ -31,7 +32,8 @@ offset_bottom = 187.2
 grow_horizontal = 2
 theme_override_colors/font_color = Color(0, 0, 0, 1)
 theme_override_font_sizes/font_size = 100
-text = "Crossing Game"
+text = "SURVIVE PITBULL
+NAMED PRINCESS"
 horizontal_alignment = 1
 
 [node name="StartGame" type="Button" parent="ColorRect"]

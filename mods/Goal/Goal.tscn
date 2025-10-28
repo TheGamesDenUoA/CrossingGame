@@ -1,12 +1,15 @@
-[gd_scene load_steps=5 format=3 uid="uid://b7fjr6hun4c8y"]
+[gd_scene load_steps=6 format=3 uid="uid://b7fjr6hun4c8y"]
 
 [ext_resource type="Script" uid="uid://736x3obx20b1" path="res://mods/Goal/goal.gd" id="1_tjooy"]
+[ext_resource type="Texture2D" uid="uid://c0ij62xti7s4f" path="res://mods/Goal/Windex .png" id="2_cfmo3"]
 
 [sub_resource type="SphereShape3D" id="SphereShape3D_qbnu2"]
 radius = 1.49
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbnu2"]
-albedo_color = Color(0, 1, 0, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_5y1pt"]
+albedo_texture = ExtResource("2_cfmo3")
+uv1_scale = Vector3(2.015, 2.015, 2.015)
+uv1_offset = Vector3(0.19, 0.01, 0)
 
 [sub_resource type="BoxMesh" id="BoxMesh_ot5dj"]
 
@@ -21,7 +24,7 @@ shape = SubResource("SphereShape3D_qbnu2")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="."]
 transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.571982, 0)
-material_override = SubResource("StandardMaterial3D_qbnu2")
+material_override = SubResource("StandardMaterial3D_5y1pt")
 mesh = SubResource("BoxMesh_ot5dj")
 skeleton = NodePath("")
 

@@ -1,11 +1,13 @@
-[gd_scene load_steps=6 format=3 uid="uid://bxocxc0vobk0y"]
+[gd_scene load_steps=7 format=3 uid="uid://bxocxc0vobk0y"]
 
 [ext_resource type="Script" uid="uid://dpy8j766gmswh" path="res://mods/Obstacle/obstacle.gd" id="1_qbnu2"]
+[ext_resource type="Texture2D" uid="uid://4idl2r8cy5pg" path="res://mods/Obstacle/princess.png" id="2_ot5dj"]
 
 [sub_resource type="BoxShape3D" id="BoxShape3D_0jfvi"]
 
-[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_qbnu2"]
-albedo_color = Color(0, 0, 0, 1)
+[sub_resource type="StandardMaterial3D" id="StandardMaterial3D_jskng"]
+albedo_texture = ExtResource("2_ot5dj")
+uv1_scale = Vector3(1.98, 1.98, 1.98)
 
 [sub_resource type="BoxMesh" id="BoxMesh_ot5dj"]
 
@@ -20,7 +22,7 @@ transform = Transform3D(1, 0, 0, 0, 1, 0, 0, 0, 1, 0, 0.571982, 0)
 shape = SubResource("BoxShape3D_0jfvi")
 
 [node name="MeshInstance3D" type="MeshInstance3D" parent="CollisionShape3D"]
-material_override = SubResource("StandardMaterial3D_qbnu2")
+material_override = SubResource("StandardMaterial3D_jskng")
 mesh = SubResource("BoxMesh_ot5dj")
 
 [node name="DetectPlayer" type="Area3D" parent="."]
